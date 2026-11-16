@@ -30,3 +30,15 @@ Use this opensource model for daily tasks better than other opensource one curre
 | 👤 Referrer | Bing7 |
 | 🎁 Benefits | Get free access to top models for 3 days and extra tokens |
 | 🔗 Referral Link | https://zcode.z.ai/invite/NZFCTJJD |
+
+
+---
+
+# 3. 1m Free tokens 
+
+free 1m tokens after verification tg as of 16th nov.
+| Details | Information |
+|----------|-------------|
+| 👤 Referrer | Bing |
+| 🎁 Benefits | Get free access to top models for 1m tokens and extra tokens |
+| 🔗 Referral Link | https://freemodel.in/register?ref=FM-5954EB |
